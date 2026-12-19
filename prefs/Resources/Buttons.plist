@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>items</key>
+	<array>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>footerText</key>
+			<string>Chọn nút muốn hiển thị. Hiện chưa được áp dụng, sẽ hoạt động sau khi hook Control Center hoàn tất.</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.example.cclab12</string>
+			<key>key</key>
+			<string>Button_airplane</string>
+			<key>label</key>
+			<string>Chế độ máy bay</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.example.cclab12</string>
+			<key>key</key>
+			<string>Button_wifi</string>
+			<key>label</key>
+			<string>Wi-Fi</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.example.cclab12</string>
+			<key>key</key>
+			<string>Button_bluetooth</string>
+			<key>label</key>
+			<string>Bluetooth</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.example.cclab12</string>
+			<key>key</key>
+			<string>Button_cellular</string>
+			<key>label</key>
+			<string>Dữ liệu di động</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.example.cclab12</string>
+			<key>key</key>
+			<string>Button_dnd</string>
+			<key>label</key>
+			<string>Không làm phiền</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.example.cclab12</string>
+			<key>key</key>
+			<string>Button_orientation</string>
+			<key>label</key>
+			<string>Khóa xoay màn hình</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.example.cclab12</string>
+			<key>key</key>
+			<string>Button_flashlight</string>
+			<key>label</key>
+			<string>Đèn pin</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.example.cclab12</string>
+			<key>key</key>
+			<string>Button_timer</string>
+			<key>label</key>
+			<string>Hẹn giờ</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.example.cclab12</string>
+			<key>key</key>
+			<string>Button_calculator</string>
+			<key>label</key>
+			<string>Máy tính</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.example.cclab12</string>
+			<key>key</key>
+			<string>Button_camera</string>
+			<key>label</key>
+			<string>Máy ảnh</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.example.cclab12</string>
+			<key>key</key>
+			<string>Button_screenrecord</string>
+			<key>label</key>
+			<string>Ghi màn hình</string>
+		</dict>
+	</array>
+	<key>title</key>
+	<string>Nút</string>
+</dict>
+</plist>

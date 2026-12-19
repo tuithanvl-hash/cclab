@@ -1,0 +1,9 @@
+Package: com.example.cclab12
+Name: CCLab12
+Version: 0.2.0
+Architecture: iphoneos-arm
+Description: Experimental Control Center tweak for iOS 12. Settings page added; button changes not yet applied.
+Maintainer: you
+Author: you
+Section: Tweaks
+Depends: firmware (>= 12.0), firmware (<< 13.0), mobilesubstrate, preferenceloader
