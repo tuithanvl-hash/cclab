@@ -6,7 +6,7 @@ BUNDLE_NAME = CCLab12Prefs
 
 CCLab12Prefs_FILES = CCLabRootListController.m CCLabButtonsController.m
 CCLab12Prefs_FRAMEWORKS = UIKit
-CCLab12Prefs_PRIVATE_FRAMEWORKS = Preferences
+CCLab12Prefs_LDFLAGS = -undefined dynamic_lookup
 CCLab12Prefs_INSTALL_PATH = /Library/PreferenceBundles
 CCLab12Prefs_CFLAGS = -fobjc-arc
 CCLab12Prefs_RESOURCE_DIRS = Resources
